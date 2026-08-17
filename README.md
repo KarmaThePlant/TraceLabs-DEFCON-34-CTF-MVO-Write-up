@@ -1,4 +1,4 @@
-<img width="2250" height="4500" alt="Submission-Censored" src="https://github.com/user-attachments/assets/cbe0a4de-8403-42b6-a39d-9b05849ece8e" />If you are here to read the more technical portion of my write-up, and not my own personal experience with the CTF and TraceLabs, then skip down to *The MVO*. 
+If you are here to read the more technical portion of my write-up, and not my own personal experience with the CTF and TraceLabs, then skip down to *The MVO*. 
 # Introduction
 This year at DEFCON 34, I had the great pleasure of participating in TraceLab's OSINT4GOOD Capture The Flag (CTF). From it I won the award of Most Valuable Open-Source Intelligence (OSINT) for the intel I was able to find! This is my experience with the CTF and also my technical write-up for my methods in finding the Most Valuable OSINT (MVO).
 
