@@ -1,4 +1,4 @@
-If you are here to read the more technical portion of my write-up, and not my own personal experience with the CTF and TraceLabs, then skip down to *The MVO*. 
+<img width="2250" height="4500" alt="Submission-Censored" src="https://github.com/user-attachments/assets/cbe0a4de-8403-42b6-a39d-9b05849ece8e" />If you are here to read the more technical portion of my write-up, and not my own personal experience with the CTF and TraceLabs, then skip down to *The MVO*. 
 # Introduction
 This year at DEFCON 34, I had the great pleasure of participating in TraceLab's OSINT4GOOD Capture The Flag (CTF). From it I won the award of Most Valuable Open-Source Intelligence (OSINT) for the intel I was able to find! This is my experience with the CTF and also my technical write-up for my methods in finding the Most Valuable OSINT (MVO).
 
@@ -24,7 +24,8 @@ Similarly, I also want to configure TraceLabs' virtual machine for the event to 
 I also think I want to set up a more thorough plan on how I want to use my 4 hours for the CTF. Going into this one, I had no idea how many cases we would be given or if each team was going to be assigned a case. It turns out that we had to find as much information that we could for 5 individuals in the 4 hours. To make sure everyone gets a fair search, I would like to set timers for myself to switch between the cases.
 
 # The Most Valuable OSINT
-![[Submission-Censored.jpg]]
+[<img width="2250" height="4500" alt="Submission-Censored" src="https://github.com/user-attachments/assets/0d7e85af-ce5a-4b53-9138-6b2ef451d416" />](https://github.com/KarmaThePlant/TraceLabs-DEFCON-34-CTF-MVO-Write-up/blob/main/Submission-Censored.jpg)
+
 Now onto what you all have been waiting for: What was the Most Valuable OSINT?
 
 The intel was related to Missing Person 1 (MP1). Out of all 5 cases, this one was the longest open case, so it felt unlikely we would find anything new. I didn't work on the cases chronologically, so I didn't notice that it was such an old case until my Mom pointed it out. The Be On The Lookout (BOLO) had a picture of MP1, their legal name, where they went missing (for this competition all cases went missing in Las Vegas, where DEFCON is held), a description of what they were wearing, and a description of the vehicle they were last seen in. 
